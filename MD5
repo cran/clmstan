@@ -1,7 +1,7 @@
-95f0c4cc530d17766089604217768c5e *DESCRIPTION
+e233d98c17330191190fcfb27534056c *DESCRIPTION
 33535af58b5632d2e43c21fd6fe9b5f5 *LICENSE
 b9f09a0b6d04e43ae63655538a4384c8 *NAMESPACE
-0f03b909355c00bc3c2652415ba91d57 *NEWS.md
+2d735f4ea07be426be368417db136e5b *NEWS.md
 c5865694c423f206f8161096fd1f4fc4 *R/clm_stan.R
 b07794e16f087ff2b1b0fbab4df228f2 *R/clmstan-class.R
 f7b667bb71e38a302c8f7dc44d1acb29 *R/link_cdfs.R
@@ -110,7 +110,7 @@ ea41f36e187046cbd637d88398380b6b *man/validate_threshold.Rd
 9330469b719ee95c2d880b3c28735545 *man/waic.clmstan.Rd
 68b329da9893e34099c7d8ad5cb9c940 *src/Makevars
 68b329da9893e34099c7d8ad5cb9c940 *src/Makevars.win
-c404333a2e5679f64e62bd4a1725ea4d *src/install.libs.R
+8f66a5c2f0ca973a73a0b8ee1f7444a3 *src/install.libs.R
 bb478e267e9419b549cfb6b6ef9c6d85 *src/stan/clm_base.stan
 b8a097c6880dde597abc783cd83ed37d *src/stan/clm_equidistant.stan
 43f8b36ddbbebb19cec1d5545097c05b *src/stan/clm_equidistant_full.stan
