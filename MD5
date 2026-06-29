@@ -1,7 +1,7 @@
-e233d98c17330191190fcfb27534056c *DESCRIPTION
+f778b56b24000e25b058059b627dbc0b *DESCRIPTION
 33535af58b5632d2e43c21fd6fe9b5f5 *LICENSE
 b9f09a0b6d04e43ae63655538a4384c8 *NAMESPACE
-2d735f4ea07be426be368417db136e5b *NEWS.md
+7feffd62ca425d12db8e12e2037e9e68 *NEWS.md
 c5865694c423f206f8161096fd1f4fc4 *R/clm_stan.R
 b07794e16f087ff2b1b0fbab4df228f2 *R/clmstan-class.R
 f7b667bb71e38a302c8f7dc44d1acb29 *R/link_cdfs.R
@@ -135,7 +135,7 @@ e12b9d775fb9a16f90a34e4f104b6288 *tests/testthat.R
 4fa0b0955b6f09135326b88b3bd0a7a8 *tests/testthat/test-link-cdfs.R
 d0c3712d67109ec13d0e0b4e662b2f4c *tests/testthat/test-link-sampling.R
 3c1ebce55ede15490df4e0585ea1ac0f *tests/testthat/test-links.R
-8a09d28dc59a598f20226f3f67336ff5 *tests/testthat/test-loo-waic.R
+deea9d26a169e6441b4b486ceee33f5c *tests/testthat/test-loo-waic.R
 40ec539ca321ac5f18e861263db444b9 *tests/testthat/test-methods.R
 4ddfb5e18eb4843c6a069b03cc35c469 *tests/testthat/test-model-consistency.R
 ec7d6e64e0cd8907ebbe6a610a37b6a9 *tests/testthat/test-predict.R
